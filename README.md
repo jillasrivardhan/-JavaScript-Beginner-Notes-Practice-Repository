@@ -1,4 +1,4 @@
-# 🚀 JavaScript Beginner Notes & Practice Repository
+# 🚀 JavaScript Beginner Notes 
 
 Welcome to this beginner-friendly JavaScript repository!
 This project contains structured notes, examples, and practice programs covering the **core fundamentals of JavaScript**.
