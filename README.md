@@ -249,6 +249,8 @@ Simple HTML file to run JavaScript files directly in the browser.
 
 # 👨‍💻 Author
 
+**srivardhan Jilla**
+
 Made with ❤️ while learning JavaScript fundamentals.
 
 ---
